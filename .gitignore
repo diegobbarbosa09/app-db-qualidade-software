@@ -11,6 +11,11 @@ node_modules
 dist
 dist-ssr
 *.local
+.npm-cache/
+.prerender/
+.playwright-mcp/
+.hallmark/before/
+.hallmark/after/
 
 # Editor directories and files
 .vscode/*

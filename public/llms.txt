@@ -1,0 +1,13 @@
+# DB Qualidade de Software
+
+> Criação de sites e soluções digitais com a identidade de pequenos empreendimentos. Atendimento remoto em todo o Brasil.
+
+## Informações
+
+- [Apresentação, serviços e portfólio](https://db-qualidade-software.vercel.app/index.md): resumo em Markdown com os serviços, os projetos e seus estágios.
+- [Site oficial](https://db-qualidade-software.vercel.app/): portfólio visual e contato.
+
+## Contato
+
+- [WhatsApp](https://wa.me/5511934552061): conversar sobre um projeto e solicitar orçamento.
+- [Instagram](https://www.instagram.com/db_qualidade_software/): perfil da DB Qualidade de Software.

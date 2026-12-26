@@ -1,0 +1,23 @@
+{
+  "scanned": "2026-12-26",
+  "findings": {
+    "framework": "React 19.3.1, TypeScript, Vite 5, Tailwind 4, Astryx 0.7.36 (package.json); React upgrade explicitly authorized",
+    "fonts": "Poppins declared without a font resource in original src/index.css; replaced with General Sans via Fontshare",
+    "palette": "Original zinc surfaces and blue controls; user explicitly authorized a new professional visual",
+    "material": "Original public project captures and logo, plus portfolio status confirmed by user"
+  },
+  "preserve": [
+    "logo",
+    "component ownership",
+    "public contact destinations",
+    "about/projects/contact ids",
+    "Google verification"
+  ],
+  "introduce": [
+    "light Coral theme",
+    "project index",
+    "explicit project status",
+    "static prerender",
+    "SEO metadata and machine-readable content"
+  ]
+}

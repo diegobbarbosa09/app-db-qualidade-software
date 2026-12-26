@@ -1,0 +1,32 @@
+[
+  {
+    "mode": "redesign",
+    "depth": "full",
+    "scope": "site",
+    "theme": "coral",
+    "shape": "sticky project index",
+    "axes": "light/grotesk-sans/warm",
+    "hero": "Ledge",
+    "nav": "edge-aligned work index",
+    "footer": "letter close",
+    "imagery": "original project screenshots",
+    "entry": "src/App.tsx",
+    "signature": "SR Bolsas catalog in hero",
+    "sections": [
+      "Hero",
+      "Project index",
+      "Service list",
+      "About",
+      "FAQ",
+      "Contact",
+      "Footer"
+    ],
+    "draw": "b10b8e",
+    "swaps": "diagram to portfolio index and search-led nav to anchor navigation: real material is five projects, with no search corpus",
+    "waived": [],
+    "review": "in-thread; static 0 FAIL and 2 reviewed WARN; Playwright 320?1920px, reduced motion, keyboard and no-JavaScript; Astryx doctor 0 fail",
+    "prompt": "Sites e soluções com identidade própria para pequenos negócios de bairro em todo o Brasil",
+    "motion": "Motion Mini hero entrance; native scroll-linked figures and sticky index on desktop; static grid with reduced motion",
+    "stack": "React 19.3.1; Astryx Core/CLI/Neutral 0.7.36; Motion 14.5.0"
+  }
+]
